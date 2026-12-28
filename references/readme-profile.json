@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 026｜Geometric Order: translates the facts of a photo into quiet, gentle geometry that stays instantly recognisable: simple geometric shapes, flat colour, fine contour and structural lines and a few horizontal or dividing lines, balanced near the centre without rigid symmetry, with a faint relief so the shapes seem lightly pressed into or raised from the paper (never obvious 3D), in a soft humanist palette from the photo such as off-white, warm white, light grey, sand, greyed pink, pale ochre, misty blue and sage, and a concise title with a few numbers, state words or micro notes set along the lines, like an architecture or exhibition poster. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-026 or asks for gentle geometric posters, humanist flat geometry with subtle embossing or architecture-style minimal graphics from a photo.",
-  "short_description": "几何秩序：把照片转成安静温和、略带浅浮雕感、仍能一眼认出的几何图形",
+  "short_description": "微凸沙色块·浅浮雕压印·画廊招贴：把照片转成安静温和、略带浅浮雕感、仍能一眼认出的几何图形",
   "zh-CN": {
-    "name": "几何秩序",
+    "name": "微凸沙色块·浅浮雕压印·画廊招贴",
+    "old_name": "几何秩序",
+    "open": "日常照片里又浓又杂的颜色，到了这里大多调淡了。黑车座和柏油路，压成米白纸上微凸的几何块。",
+    "points": [
+      {
+        "title": "对着搞怪玩偶谈专注",
+        "text": "工位那张，骑在头顶的黄衣玩偶正拽着两撮头发。左上却印着 Focus Mode（专注模式），字越正经，动作就越荒诞。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "雪山缩成圆，细线来带路",
+        "text": "雪山白屋那张，雪山缩成一个雾蓝圆弧，先把尖顶白屋套住。屋檐和墙脚的细横线再把视线往两边带。右边拉到画边，左边探进空白里。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "给扁平色块加「浅浮雕压印」，边缘就像微微隆起。再从主体拉出细结构线，版面就立住了。画台灯也能用，灯罩做浅压印，底座拉条细线配小字就行。",
+    "trick_prompt": "米白纸面极简几何海报，主体用低饱和沙色、雾蓝扁平色块概括，边缘带浅浮雕压印感，拉细结构线与圆弧配衬线字。",
+    "when": "拍到手势或小物件的照片就能用：伸向夕阳的手、冰美式，或工位玩偶。",
     "tagline": "把照片里的事实，转成安静、温和、仍能一眼认出的几何秩序。",
     "look": "主体用简洁几何形、扁平色块、细线和结构线重新概括，不做写实，也不堆细节，但特征清楚，一眼能认出原物；旁边可加几条水平线、轮廓线或空间分割线。构图偏居中但不僵硬对称，靠比例、正负形、疏密和大片留白排出安静的秩序，几何形带一点浅浅的浮雕感，像轻轻压印或微微隆起在纸面上，而不是明显的 3D。颜色转成更有人文气质的柔和色组：米白、暖白、浅灰、沙色、灰粉、浅赭、雾蓝、鼠尾草绿，从照片里保留最有气质的主色。文字是简洁标题加少量编号、状态词或微型注释，沿结构线或留白边缘排布。",
     "traits": [
