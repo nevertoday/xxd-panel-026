@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 026｜Geometric Order: translates the facts of a photo into quiet, gentle geometry that stays instantly recognisable: simple geometric shapes, flat colour, fine contour and structural lines and a few horizontal or dividing lines, balanced near the centre without rigid symmetry, with a faint relief so the shapes seem lightly pressed into or raised from the paper (never obvious 3D), in a soft humanist palette from the photo such as off-white, warm white, light grey, sand, greyed pink, pale ochre, misty blue and sage, and a concise title with a few numbers, state words or micro notes set along the lines, like an architecture or exhibition poster. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-026 or asks for gentle geometric posters, humanist flat geometry with subtle embossing or architecture-style minimal graphics from a photo.",
+  "skill_description": "XXD Panel 026｜Raised Sand Blocks: translates the facts of a photo into quiet, gentle geometry that stays instantly recognisable: simple geometric shapes, flat colour, fine contour and structural lines and a few horizontal or dividing lines, balanced near the centre without rigid symmetry, with a faint relief so the shapes seem lightly pressed into or raised from the paper (never obvious 3D), in a soft humanist palette from the photo such as off-white, warm white, light grey, sand, greyed pink, pale ochre, misty blue and sage, and a concise title with a few numbers, state words or micro notes set along the lines, like an architecture or exhibition poster. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-026 or asks for gentle geometric posters, humanist flat geometry with subtle embossing or architecture-style minimal graphics from a photo.",
   "short_description": "微凸沙色块·浅浮雕压印·画廊招贴：把照片转成安静温和、略带浅浮雕感、仍能一眼认出的几何图形",
   "zh-CN": {
     "name": "微凸沙色块·浅浮雕压印·画廊招贴",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Geometric Order",
+    "name": "Raised Sand Blocks · Shallow Relief · Gallery Poster",
+    "old_name": "Geometric Order",
+    "open": "The loud, busy colours in everyday photos mostly get dialled back here. A black bike seat and asphalt are pressed into lightly raised geometric blocks on off-white paper.",
+    "points": [
+      {
+        "title": "Talking focus with a goofy doll",
+        "text": "In the desk shot, a doll in yellow sits on top of someone's head, tugging two tufts of hair. Yet the top left reads “Focus Mode”. The more serious the label, the more absurd the action.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "Snow peak turned arc, lines lead the way",
+        "text": "In the snow-mountain shot, the peak shrinks into a mist-blue arc that frames the white house with its pointed roof. Fine horizontal lines from the eaves and the base of the wall then draw your eye outward. The right line runs all the way to the edge, while the left reaches out into the open space.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "Add “shallow relief” to flat colour blocks, and their edges look gently raised, as if lightly embossed on the paper. Draw a few fine structural lines out from the subject, and the whole layout feels anchored. You can try it on a desk lamp too: give the shade shallow relief, and run one fine line from the base alongside small text.",
+    "trick_prompt": "Minimalist geometric poster on off-white paper, the subject simplified into muted sand and mist-blue flat colour blocks with lightly embossed shallow relief edges, fine structural lines and circular arcs paired with serif type.",
+    "when": "Works with photos of hand gestures or small objects: a hand reaching towards the sunset, an iced Americano, or a desk doll.",
     "tagline": "Translates the facts of a photo into quiet, gentle geometry that you can still recognise at a glance.",
     "look": "The subject is rebuilt from simple geometric shapes, flat colour, fine lines and structural lines, without realism or piled-up detail, yet with its features clear enough to recognise at once; a few horizontal lines, contour lines or dividing lines can be added. The layout sits near the centre without rigid symmetry, finding a calm order through proportion, positive and negative shapes, density and wide whitespace, and the shapes carry a faint relief, as if lightly pressed into or raised from the paper rather than obviously 3D. Colours turn into a soft, humanist set: off-white, warm white, light grey, sand, greyed pink, pale ochre, misty blue and sage, keeping the photo's most characterful main colour. Text is a concise title with a few numbers, state words or micro notes set along the structural lines or the edge of the whitespace.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "幾何学的秩序",
-    "tagline": "写真の中の事実を、静かでやさしく、それでも一目でわかる幾何学の秩序に置き換えます。",
+    "name": "浮き上がる砂色の面・浅いエンボス・ギャラリーポスター",
+    "old_name": "幾何学的秩序",
+    "open": "日常の写真にある濃くてごちゃついた色も、ここではほとんどが淡く整えられます。黒いサドルとアスファルトは、オフホワイトの紙からわずかに浮き上がる幾何学的な面になります。",
+    "points": [
+      {
+        "title": "おどけた人形に「Focus Mode」",
+        "text": "デスクの1枚では、頭の上に乗った黄色い服の人形が、髪の毛を2束引っ張っています。それなのに左上には「Focus Mode」と入っています。言葉がまじめなほど、動きのシュールさが引き立ちます。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "雪山は円に、細い線が道案内",
+        "text": "雪山と白い家の1枚では、雪山がミストブルーの円弧に縮められ、とんがり屋根の白い家を後ろから包んでいます。次に、軒先と壁の足元から伸びる細い横線が、視線を左右へ導きます。右の線は画面の端まで届き、左の線は余白の途中まで伸びています。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "平面的な色面に「浅いエンボス」を加えると、縁がほんのり盛り上がったように見えます。さらに被写体から細い構造線を引けば、画面がぐっと引き締まります。デスクライトを描くときにも使えて、シェードに浅いエンボスをかけ、土台から細い線を1本伸ばし、小さな文字を添えるだけです。",
+    "trick_prompt": "オフホワイトの紙面のミニマルな幾何学ポスター。被写体を低彩度のサンドカラーとミストブルーの平面的な色面でまとめ、縁に浅いエンボスを加え、細い構造線と円弧を引いてセリフ体の文字を添える。",
+    "when": "手の仕草や小物の写真ならどれでも使えます。夕日に伸ばした手、アイスアメリカーノ、デスク周りの人形などによく合います。",
+    "tagline": "写真に写ったものを、静かで穏やか、それでいて一目でそれとわかる幾何学の秩序に整えます。",
     "look": "主役はシンプルな幾何形、平らな色面、細い線、構造線で描き直し、写実にも細部の積み重ねにもせず、それでも特徴ははっきりしていて一目で元のものとわかります。水平線、輪郭線、空間を分ける線を少し加えることもあります。構図は中央寄りですが硬い対称にはせず、比率、正負の形、疎密、大きな余白で静かな秩序をつくります。形にはごく浅いレリーフ感があり、紙にそっと押し当てたか、わずかに盛り上がったように見えますが、はっきりした 3D ではありません。色はより人間味のあるやわらかな組み合わせに変え、オフホワイト、温かい白、淡いグレー、砂色、グレーがかったピンク、淡い黄土、霧のブルー、セージグリーンを基調に、写真のいちばん品のある主色を残します。文字は簡潔なタイトルに少しの番号、状態語、小さな注記を添え、構造線や余白の縁に沿って置きます。",
     "traits": [
-      "やさしい簡略化",
+      "やわらかな単純化",
       "幾何学",
       "静けさ",
-      "紙の呼吸",
-      "主役がわかる"
+      "呼吸する紙面",
+      "被写体のわかりやすさ"
     ],
     "good": [
       "構造のはっきりした建物やモノ：小さな建物、橋、ティーポット、椅子",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "기하학적 질서",
-    "tagline": "사진 속 사실을 조용하고 온화하면서도 한눈에 알아볼 수 있는 기하학적 질서로 옮깁니다.",
+    "name": "살짝 볼록한 모래색 면 · 엠보싱 · 갤러리 포스터",
+    "old_name": "기하학적 질서",
+    "open": "일상 사진의 진하고 뒤섞인 색들이 여기 오면 대부분 옅어져요. 검은 안장과 아스팔트 길도 미색 종이 위에 살짝 볼록한 기하학적 면으로 찍혀 나와요.",
+    "points": [
+      {
+        "title": "장난꾸러기 인형 앞에서 꺼낸 집중 얘기",
+        "text": "사무실 자리 그림에서는 머리 위에 올라탄 노란 옷 인형이 머리카락 두 갈래를 잡아당기고 있어요. 그런데 왼쪽 위에는 떡하니 'Focus Mode'가 적혀 있네요. 문구가 진지할수록 동작이 더 엉뚱하게 느껴져요.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "설산은 원으로, 가는 선이 길잡이",
+        "text": "설산과 하얀 집 그림에서는 설산이 미스트 블루 둥근 호로 줄어들어 뾰족 지붕 하얀 집을 먼저 감싸요. 이어서 처마와 벽 아랫단에서 뻗은 가는 가로선이 시선을 양옆으로 이끌죠. 오른쪽 선은 그림 끝까지 닿고, 왼쪽 선은 여백 속으로 들어가요.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "평면 색면에 '엠보싱'을 더하면 가장자리가 살짝 올라온 것처럼 보여요. 여기에 주 피사체에서 가는 구조선을 끌어내면 화면이 단단하게 자리 잡아요. 탁상 스탠드를 그릴 때도 갓은 얕은 엠보싱으로 처리하고, 받침대에서 가는 선을 하나 빼서 작은 글씨만 곁들이면 돼요.",
+    "trick_prompt": "미색 종이 위 미니멀 기하 포스터, 저채도 모래색과 미스트 블루 평면 색면으로 단순화한 주 피사체, 가장자리에 엠보싱 느낌, 가는 구조선과 둥근 호, 세리프 서체 배치",
+    "when": "손동작이나 작은 소품을 찍은 사진에 잘 맞아요. 노을을 향해 뻗은 손, 아이스 아메리카노, 책상 위 인형 같은 사진이면 충분해요.",
+    "tagline": "사진 속 실제 모습을 조용하고 부드러우면서도 한눈에 알아볼 수 있는 기하학적 질서로 바꿉니다.",
     "look": "주인공은 간결한 기하 도형, 평평한 색면, 가는 선과 구조선으로 다시 정리하며, 사실적으로 그리거나 세부를 쌓지 않지만 특징은 분명해 한눈에 원래 대상을 알아봅니다. 수평선, 윤곽선, 공간을 나누는 선 몇 개를 더하기도 합니다. 구도는 가운데에 가깝지만 딱딱한 대칭은 피하고, 비율, 양음 형태, 밀도, 넓은 여백으로 조용한 질서를 만듭니다. 도형에는 아주 얕은 부조감이 있어 종이에 살짝 눌러 찍었거나 조금 솟아오른 듯 보이지만, 뚜렷한 3D는 아닙니다. 색은 더 인문적인 부드러운 조합으로 바꾸어 오프화이트, 따뜻한 흰색, 연회색, 모래색, 회분홍, 연한 황토, 안개 파랑, 세이지 그린을 바탕으로 사진에서 가장 품위 있는 주색을 남깁니다. 글자는 간결한 제목에 약간의 번호, 상태어, 작은 메모를 더해 구조선이나 여백 가장자리를 따라 둡니다.",
     "traits": [
       "부드러운 단순화",
       "기하학",
-      "고요함",
-      "종이의 숨결",
-      "알아볼 수 있는 주인공"
+      "조용함",
+      "종이 여백의 호흡",
+      "알아보기 쉬운 피사체"
     ],
     "good": [
       "구조가 분명한 건물과 사물: 작은 건물, 다리, 찻주전자, 의자",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "نظام هندسي",
-    "tagline": "يترجم وقائع الصورة إلى هندسة هادئة لطيفة يبقى عنصرها معروفاً من النظرة الأولى.",
+    "name": "كتل رملية بارزة · نقش بارز خفيف · ملصق معرض فني",
+    "old_name": "نظام هندسي",
+    "open": "الألوان القوية والمختلطة في الصور اليومية يخفت معظمها هنا. يُضغط المقعد الأسود والطريق الإسفلتي إلى كتل هندسية بارزة قليلاً على ورق أبيض عاجي.",
+    "points": [
+      {
+        "title": "عبارة التركيز ودمية مشاغبة فوق الرأس",
+        "text": "في صورة المكتب، تجلس دمية بملابس صفراء فوق الرأس وتشدّ خصلتين من الشعر. ومع ذلك طُبعت في الأعلى يساراً عبارة «Focus Mode» (وضع التركيز). كلما زادت جدية العبارة، بدت الحركة أشدّ عبثيةً.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "الجبل في قوس والخطوط تقود العين",
+        "text": "في صورة الجبل الثلجي والبيت الأبيض، يُختزل الجبل في قوس دائري بالأزرق الضبابي يحيط بالبيت الأبيض ذي السقف المدبّب. ثم تمتدّ خطوط أفقية رفيعة من حافة السقف وقاعدة الجدار، فتقود العين نحو الجانبين. الخط الأيمن يمتدّ حتى حافة الصورة، بينما يتوغّل الأيسر داخل المساحة الفارغة.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "إضافة «نقش بارز خفيف» إلى المساحات اللونية المسطحة تجعل حوافها تبدو بارزة قليلاً فوق الورق. وبعد مدّ خطوط بنيوية رفيعة من العنصر الرئيسي، يتماسك التكوين. وتصلح الطريقة نفسها لرسم مصباح مكتب: غطاؤه بنقش بارز خفيف، وخط رفيع يمتدّ من قاعدته مع بضع كلمات صغيرة.",
+    "trick_prompt": "ملصق هندسي بسيط على ورق أبيض عاجي، يُلخَّص فيه العنصر الرئيسي بمساحات لونية مسطحة منخفضة التشبع بالرملي والأزرق الضبابي، مع حواف تحمل إحساس نقش بارز خفيف، وخطوط بنيوية رفيعة وأقواس دائرية وخط مذيّل (serif).",
+    "when": "يصلح للصور التي تضمّ حركة يد أو أغراضاً صغيرة: يد ممدودة نحو الغروب، أو قهوة أمريكانو مثلجة، أو دمية على المكتب.",
+    "tagline": "يحوّل تفاصيل الصورة إلى نظام هندسي هادئ ولطيف، يظلّ التعرّف عليها سهلاً من النظرة الأولى.",
     "look": "يُعاد بناء العنصر من أشكال هندسية بسيطة ومساحات لونية مسطّحة وخطوط رفيعة وخطوط بنية، بلا واقعية ولا تكديس للتفاصيل، لكن مع ملامح واضحة تكفي للتعرّف عليه فوراً، ويمكن إضافة بضعة خطوط أفقية أو خطوط حدود أو خطوط تقسيم. يقترب التكوين من المركز من دون تماثل جامد، ويجد نظامه الهادئ في النِسب والأشكال الموجبة والسالبة والكثافة والفراغ الواسع، وتحمل الأشكال نتوءاً خفيفاً كأنها مطبوعة بضغط رقيق على الورق أو بارزة منه قليلاً، لا مجسّمة بوضوح. تتحول الألوان إلى مجموعة ناعمة ذات طابع إنساني: أبيض مائل إلى الكريمي، وأبيض دافئ، ورمادي فاتح، ورملي، ووردي رمادي، ومغرة فاتحة، وأزرق ضبابي، وأخضر مريمي، مع الإبقاء على أكثر ألوان الصورة تميّزاً. النص عنوان موجز مع قليل من الأرقام أو كلمات الحالة أو الملاحظات الدقيقة على خطوط البنية أو حافة الفراغ.",
     "traits": [
       "تبسيط لطيف",
       "هندسة",
       "هدوء",
-      "ورق يتنفس",
-      "عنصر قابل للتعرّف"
+      "مساحة تنفّس على الورق",
+      "وضوح العنصر الرئيسي"
     ],
     "good": [
       "مبانٍ وأشياء واضحة البنية: مبنى صغير، جسر، إبريق شاي، كرسي",

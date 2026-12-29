@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 026｜Geometric Order
+# XXD Panel 026｜Raised Sand Blocks · Shallow Relief · Gallery Poster
 
 **Translates the facts of a photo into quiet, gentle geometry that you can still recognise at a glance.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The loud, busy colours in everyday photos mostly get dialled back here. A black bike seat and asphalt are pressed into lightly raised geometric blocks on off-white paper.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090433161096581434"><img src="./assets/examples/sample-01.jpg" alt="Talking focus with a goofy doll"></a><br><strong>Talking focus with a goofy doll</strong><br>In the desk shot, a doll in yellow sits on top of someone's head, tugging two tufts of hair. Yet the top left reads “Focus Mode”. The more serious the label, the more absurd the action.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090433161096581434"><img src="./assets/examples/sample-02.jpg" alt="Snow peak turned arc, lines lead the way"></a><br><strong>Snow peak turned arc, lines lead the way</strong><br>In the snow-mountain shot, the peak shrinks into a mist-blue arc that frames the white house with its pointed roof. Fine horizontal lines from the eaves and the base of the wall then draw your eye outward. The right line runs all the way to the edge, while the left reaches out into the open space.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Add “shallow relief” to flat colour blocks, and their edges look gently raised, as if lightly embossed on the paper. Draw a few fine structural lines out from the subject, and the whole layout feels anchored. You can try it on a desk lamp too: give the shade shallow relief, and run one fine line from the base alongside small text.
+
+Copy this line:
+
+> Minimalist geometric poster on off-white paper, the subject simplified into muted sand and mist-blue flat colour blocks with lightly embossed shallow relief edges, fine structural lines and circular arcs paired with serif type.
+
+**When to use it:** Works with photos of hand gestures or small objects: a hand reaching towards the sunset, an iced Americano, or a desk doll.
+
+**Formerly:** Geometric Order<br>**Keywords:** Gentle simplification · Geometry · Quiet · Breathing paper · Recognisable subject
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 026 prompt.
 
-- **What it looks like:** The subject is rebuilt from simple geometric shapes, flat colour, fine lines and structural lines, without realism or piled-up detail, yet with its features clear enough to recognise at once; a few horizontal lines, contour lines or dividing lines can be added. The layout sits near the centre without rigid symmetry, finding a calm order through proportion, positive and negative shapes, density and wide whitespace, and the shapes carry a faint relief, as if lightly pressed into or raised from the paper rather than obviously 3D. Colours turn into a soft, humanist set: off-white, warm white, light grey, sand, greyed pink, pale ochre, misty blue and sage, keeping the photo's most characterful main colour. Text is a concise title with a few numbers, state words or micro notes set along the structural lines or the edge of the whitespace.
-- **Keywords:** Gentle simplification · Geometry · Quiet · Breathing paper · Recognisable subject
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

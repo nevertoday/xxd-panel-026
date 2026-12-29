@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-026"
   short_description: "微凸沙色块·浅浮雕压印·画廊招贴：把照片转成安静温和、略带浅浮雕感、仍能一眼认出的几何图形"
-  default_prompt: "Use $xxd-panel-026 to turn my photo into Geometric Order artwork."
+  default_prompt: "Use $xxd-panel-026 to turn my photo into Raised Sand Blocks artwork."
 
 policy:
   allow_implicit_invocation: true
